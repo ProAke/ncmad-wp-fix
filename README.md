@@ -20,3 +20,5 @@ docker compose up -d --wait gateway
 - ปิดด้วย `docker compose down` ข้อมูลใน volumes ยังอยู่ ไม่ต้องลบ `.env` ระหว่างใช้งาน เพราะรหัสผ่านฐานข้อมูลถูกตั้งครั้งแรกที่สร้าง volume
 
 [คู่มือนำเข้าข้อมูล ซ้อมอัปเกรด ตรวจความเสี่ยง และวางแผน rollback](docs/staging-and-review.th.md)
+
+[คู่มือแยกรูปไว้ใน Google Drive และดึงเฉพาะเมื่อใช้งาน](docs/media-storage.th.md)
